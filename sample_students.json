@@ -1,0 +1,113 @@
+[
+  {
+    "student_id": "STU001",
+    "name": "John Doe",
+    "class_name": "10",
+    "section": "A",
+    "roll_number": "101",
+    "academic_year": "2024-2025",
+    "attendance_percentage": 95.5,
+    "remarks": "Excellent performance. Keep up the good work!",
+    "subjects": [
+      {
+        "subject_name": "Mathematics",
+        "marks_obtained": 85.0,
+        "max_marks": 100.0
+      },
+      {
+        "subject_name": "Science",
+        "marks_obtained": 92.0,
+        "max_marks": 100.0
+      },
+      {
+        "subject_name": "English",
+        "marks_obtained": 88.0,
+        "max_marks": 100.0
+      },
+      {
+        "subject_name": "Social Studies",
+        "marks_obtained": 90.0,
+        "max_marks": 100.0
+      },
+      {
+        "subject_name": "Computer Science",
+        "marks_obtained": 95.0,
+        "max_marks": 100.0
+      }
+    ]
+  },
+  {
+    "student_id": "STU002",
+    "name": "Jane Smith",
+    "class_name": "10",
+    "section": "B",
+    "roll_number": "102",
+    "academic_year": "2024-2025",
+    "attendance_percentage": 98.0,
+    "remarks": "Outstanding academic achievement. Well done!",
+    "subjects": [
+      {
+        "subject_name": "Mathematics",
+        "marks_obtained": 95.0,
+        "max_marks": 100.0
+      },
+      {
+        "subject_name": "Science",
+        "marks_obtained": 98.0,
+        "max_marks": 100.0
+      },
+      {
+        "subject_name": "English",
+        "marks_obtained": 92.0,
+        "max_marks": 100.0
+      },
+      {
+        "subject_name": "Social Studies",
+        "marks_obtained": 94.0,
+        "max_marks": 100.0
+      },
+      {
+        "subject_name": "Computer Science",
+        "marks_obtained": 97.0,
+        "max_marks": 100.0
+      }
+    ]
+  },
+  {
+    "student_id": "STU003",
+    "name": "Bob Johnson",
+    "class_name": "9",
+    "section": "A",
+    "roll_number": "201",
+    "academic_year": "2024-2025",
+    "attendance_percentage": 87.5,
+    "remarks": "Good progress. Needs improvement in Mathematics.",
+    "subjects": [
+      {
+        "subject_name": "Mathematics",
+        "marks_obtained": 65.0,
+        "max_marks": 100.0
+      },
+      {
+        "subject_name": "Science",
+        "marks_obtained": 75.0,
+        "max_marks": 100.0
+      },
+      {
+        "subject_name": "English",
+        "marks_obtained": 80.0,
+        "max_marks": 100.0
+      },
+      {
+        "subject_name": "Social Studies",
+        "marks_obtained": 78.0,
+        "max_marks": 100.0
+      },
+      {
+        "subject_name": "Computer Science",
+        "marks_obtained": 82.0,
+        "max_marks": 100.0
+      }
+    ]
+  }
+]

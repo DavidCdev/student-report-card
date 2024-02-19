@@ -1,0 +1,16 @@
+# Policy Corrections Document
+# Format: TYPE|PATTERN|VALUE|DESCRIPTION
+# TYPE can be: ADD, MULTIPLY, SET, ROUND_UP
+# PATTERN can be: STUDENT_ID:pattern, CLASS:pattern, SUBJECT:pattern
+
+# Add 2 bonus marks to all students in Mathematics
+ADD|SUBJECT:Mathematics|2.0|Bonus marks for Mathematics
+
+# Add 1 mark to all students in Class 10
+ADD|CLASS:10|1.0|Class 10 bonus marks
+
+# Round up marks for all students in Science
+ROUND_UP|SUBJECT:Science|0.0|Round up Science marks
+
+# Add 5 marks to specific student
+ADD|STUDENT_ID:STU001|5.0|Special bonus for STU001
