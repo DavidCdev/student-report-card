@@ -24,3 +24,4 @@ echo Build successful!
 echo Executable location: dist\StudentMarkManager.exe
 echo.
 pause
+
