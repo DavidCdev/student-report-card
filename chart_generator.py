@@ -258,3 +258,4 @@ class ChartGenerator:
         chart_paths.append(pdf_path)
         
         return chart_paths
+
