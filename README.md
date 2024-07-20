@@ -265,3 +265,4 @@ The system follows standard grading guidelines:
 - **matplotlib**: Chart creation
 - **numpy**: Numerical operations
 - **pyinstaller**: Executable creation (optional)
+
