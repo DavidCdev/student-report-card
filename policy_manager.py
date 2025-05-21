@@ -143,3 +143,4 @@ class PolicyManager:
         for correction in self.corrections:
             if correction.matches_student(student):
                 correction.apply(student)
+
