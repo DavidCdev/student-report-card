@@ -337,3 +337,4 @@ class ReportCardGenerator:
         doc.build(story, onFirstPage=self._create_header, onLaterPages=self._create_header)
         
         return output_path
+
