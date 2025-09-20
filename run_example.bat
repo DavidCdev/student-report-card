@@ -17,3 +17,4 @@ echo.
 echo Check the 'output' folder for generated reports!
 echo.
 pause
+
